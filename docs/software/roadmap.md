@@ -1,13 +1,11 @@
-# Roadmap 2026
+# Roadmap 2027
 
-## Calendar
+Activetigger should include zero-shot and image annotation.
 
-- May 2026: v1
-- December 2026: updated v1 (general design)
+To achieve this, our roadmap sets three priorities for 2027:
 
-## Main next steps
+- Define general account policies and enable authentication via OIDC/SAML to integrate with larger ecosystems
+- Integrate generative models into the standard workflow to facilitate pre-annotation
+- Complete the image project features so they can move into production, as text projects have
 
-- Improve generative panel
-- Multilabel workflow
-- Optimize visualisation for large datasets
-- Span annotation
+Bonus: experiment with information extraction and video

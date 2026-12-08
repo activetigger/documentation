@@ -2,12 +2,15 @@
 
 ## Scientific board in 2026
 
-- Étienne Ollion (CREST)
 - Julien Boelaert (Université de Lille)
 - Emma Bonutti (CREST)
 - Annina Claesson (CREST)
 - Arnault Chatelain (CREST)
+- Étienne Ollion (CREST)
+- Adrien Rougier (CREST)
 - Émilien Schultz (CREST)
+
+With the contribution from the CSS group
 
 ## Contributors (code & documentation)
 
