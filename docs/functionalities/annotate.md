@@ -41,7 +41,6 @@ The center of the page displays the text box as well as several buttons.
 - <span class="action primary">Skip</span> : move on to the next input without altering the annotation.
 - Add a comment to your annotation in the comment text box. 
 - <span>![](../img/icons/book.svg)</span>    : access or edit the Codebook during annotation.
-- <span>![](../img/icons/add.svg)</span> : add a label to your scheme.
 
 
 Most actions can be triggered with hotkeys (1,2,3 .. → or DEL).
