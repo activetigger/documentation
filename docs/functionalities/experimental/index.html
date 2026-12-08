@@ -88,9 +88,11 @@
                   </li>
                   <li class="toctree-l1 current"><a class="reference internal current" href="#">Experimental features</a>
     <ul class="current">
-    <li class="toctree-l2"><a class="reference internal" href="#how-to-try-an-experimental-feature">How to try an experimental feature</a>
-    </li>
     <li class="toctree-l2"><a class="reference internal" href="#current-experimental-features">Current experimental features</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#how-to-try-an-experimental-feature-on-the-crest-instance">How to try an experimental feature on the CREST instance</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#how-to-try-an-experimental-feature-on-your-own-instance">How to try an experimental feature on your own instance</a>
     </li>
     </ul>
                   </li>
@@ -145,12 +147,20 @@
             <div class="section" itemprop="articleBody">
               
                 <h1 id="experimental-features">Experimental features</h1>
-<p>This page lists features that are under active development and <strong>not yet part of the main release</strong>. They are exploratory: behavior, parameters, and even the existence of the feature can change without notice. You need to switch to the experimental mode (bottom of the main page, when available).</p>
+<p>This page lists features that are under active development and <strong>not yet part of the main release</strong>. They are exploratory: behavior, parameters, and even the existence of the feature can change without notice. </p>
+<h2 id="current-experimental-features">Current experimental features</h2>
+<ul>
+<li><code>image</code> : create image projects, annotate images and train image classifiers.</li>
+<li><code>Named Entity Recognition in Span annotation mode</code></li>
+</ul>
+<h2 id="how-to-try-an-experimental-feature-on-the-crest-instance">How to try an experimental feature on the CREST instance</h2>
+<p>You simply need to switch to the experimental mode by clicking on the "🧪experimental" button at the bottom of the log page.</p>
+<p><img alt="" src="../../img/functionalities/experimental_mode.png" /></p>
+<h2 id="how-to-try-an-experimental-feature-on-your-own-instance">How to try an experimental feature on your own instance</h2>
 <div class="admonition warning">
 <p class="admonition-title">Warning</p>
 <p>Experimental features usually live in <strong>dedicated branches</strong> of the <a href="https://github.com/activetigger/activetigger">ActiveTigger repository</a> rather than <code>main</code>. To try them, you will need to check out the corresponding branch and run the application from source. Hosted instances may not expose these features.</p>
 </div>
-<h2 id="how-to-try-an-experimental-feature">How to try an experimental feature</h2>
 <ol>
 <li>Identify the branch where the feature is being developed (mentioned in the section below, or in the related pull request / issue).</li>
 <li>Clone the repository and switch to that branch:
@@ -164,10 +174,6 @@
 <p class="admonition-title">Info</p>
 <p>Experimental features may require database migrations or specific configuration that differs from the main release. Use a fresh project to avoid corrupting existing data.</p>
 </div>
-<h2 id="current-experimental-features">Current experimental features</h2>
-<ul>
-<li><code>image</code> : it allows to create image projects, to annotate images</li>
-</ul>
               
             </div>
           </div><footer>
