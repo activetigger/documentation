@@ -33,10 +33,12 @@ A development instance of ActiveTigger is running on the Groupe ENSAE-ENSAI serv
 2. Once your account is created, you can:
     - Upload data and annotate text
     - Train classification models
-    - Report bugs or suggest features via [GitHub issues](https://github.com/activetigger/activetigger/issues)
+    - Report bugs or suggest features via [GitHub issues](https://github.com/activetigger/activetigger/issues).
 
 !!! info "Account policy"
+    There can only be one active account per e-mail address.  
     Accounts without any activity may be deactivated after 2 months.
+
 
 #### How to get in touch
 

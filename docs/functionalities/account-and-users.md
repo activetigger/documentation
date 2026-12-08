@@ -20,7 +20,7 @@ Three roles are defined with different rights:
 - <span class="highlight">Collaborator</span>: Collaborators have the same rights as managers but cannot delete anything and cannot curate disagreements.
 - <span class="highlight">Annotator</span>: Annotators can see the [Codebook page](./codebook.md) and the [Explore page](./explore.md) (but they cannot perform any action), and they can access the [Annotate page](./annotate.md) (where they can perform any action except creating or deleting elements).  
 
-Each role is project-dependent and can be managed by the managers of a project. After selecting the appropriate <span class="parameter primary">Project</span>, they can type the name of a <span class="parameter primary">User</span> and grant them the appropriate rights (select the desired role, then click ![](../img/icons/plus.svg)).
+Each role is project-dependent and can be managed by the managers of a project. After selecting the appropriate <span class="parameter primary">Project</span>, they can type the (unique) username of a <span class="parameter primary">User</span> and grant them the appropriate rights (select the desired role, then click ![](../img/icons/plus.svg)). To be able to add a user, they should [have an account](../technicalities/access.md) on the instance you are working on.
 
 One last role exists, which is unique and held by the administrator: 
 

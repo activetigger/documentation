@@ -40,7 +40,8 @@ The center of the page displays the text box as well as several buttons.
 - <span class="action primary">![](../img/icons/no-tag.svg) No tag</span> : if a tag exists, remove it and move on to the next input.
 - <span class="action primary">Skip</span> : move on to the next input without altering the annotation.
 - Add a comment to your annotation in the comment text box. 
-- Click on <span class="action secondary">![](../img/icons/book.svg)</span> to access the Codebook during annotation. 
+- <span>![](../img/icons/book.svg)</span>    : access or edit the Codebook during annotation.
+
 
 Most actions can be triggered with hotkeys (1,2,3 .. → or DEL).
 
