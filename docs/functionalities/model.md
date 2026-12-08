@@ -104,8 +104,10 @@ The Evaluation tab shows similar components as the [Training](#training) tab. Af
 Once you have selected the model with the best performance, you can use the Prediction tab to apply the model to the rest of your data. 
 
 Select the right model, then:
+
 - <span class="action primary">Predictions on the entire dataset</span> to compute predictions over the data already imported in ActiveTigger but that has not been manually annotated. 
 - <span class="action primary">Prediction on an external dataset</span> to import a dataset (in CSV, XLSX or Parquet format) and compute predictions over this data. 
+- <span class="action primary">Test on a single text</span> to type text and test which label the model predicts for it. Results are the entropy ("confidence" of the prediction) for each label. 
 
 You can download the predictions in the [Export page](./export.md).
 
