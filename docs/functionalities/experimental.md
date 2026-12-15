@@ -5,11 +5,12 @@ This page lists features that are under active development and **not yet part of
 ## Current experimental features
 
 - `image` : create image projects, annotate images and train image classifiers.
-- `Named Entity Recognition in Span annotation mode`
+- `lexicometry` : additional statistics for text exploration.
+- `Named Entity Recognition (NER) in span annotation mode`
 
 ## How to try an experimental feature on the CREST instance
 
-You simply need to switch to the experimental mode by clicking on the "🧪experimental" button at the bottom of the log page.
+You simply need to switch from Stable to Experimental mode using the toggle switch button at the top of the log page. 
 
 ![](../img/functionalities/experimental_mode.png)
 
