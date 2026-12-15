@@ -65,7 +65,7 @@ The import tab allows you to import data for the current process outside of the 
 
 ![](../img/functionalities/import.png)
 
-- **Import annotations**: import annotations for existing elements in the train dataset. The IDs must match with the IDs in your train set. If the labels differ, new labels will be created. **If annotations already exist, they will be overwritten.**
+- **Import annotations**: import annotations for existing elements in the train dataset (default). The IDs must match with the IDs in your train set. If the labels differ, new labels will be created. **If annotations already exist, they will be overwritten.**
     - <span class="parameter">File to upload</span>: Parquet, CSV or XLSX file, limit defined by the administrator.
     - <span class="parameter">Column for ID</span>: column from the loaded dataset that must match the external IDs from the current text inputs.
     - <span class="parameter">Column for annotations</span>: column from the loaded dataset that contains the annotations to import.

@@ -29,6 +29,9 @@ The table summarizes existing labels in the current scheme and the distribution 
 
 - <span class="action input">New label name</span> then <span class="action primary">Add</span> to create a new label.
 - <span class="icon">![](../img/icons/delete.svg)</span> to delete the specific label.
-- <span class="icon">![](../img/icons/rename.svg)</span> to rename the specific label (renaming a label to the name of an existing label will result in merging existing annotations).
+- <span class="icon">![](../img/icons/rename.svg)</span> to rename the specific label. No annotation is overwritten in the annotation history log, which means that all name changes are traceable. 
+
+!!! warning 
+    Renaming a label to the name of an existing label will result in merging existing annotations.
 
 The rows can be re-ordered through drag and drop. Reordering rows will change the order of the labels in the [Annotate Page](./annotate.md). 

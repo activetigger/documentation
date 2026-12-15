@@ -71,8 +71,6 @@ The last hundred inputs annotated are visible underneath the annotation panel. F
 - You can choose to view your annotation history as cards (default) or as a table by clicking on <span class="action secondary">![](../img/icons/display-as-table.svg)</span>. 
 - You can also hide the history without clearing it by clicking on <span class="action secondary">![](../img/icons/hide-history.svg)</span>.
 
-!!! warning 
-    Changing scheme will automatically clear the history.
 
 ### Active Learning in practice
 
